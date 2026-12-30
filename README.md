@@ -1,19 +1,19 @@
 # PS2 · Gundam vs. Zeta Gundam
 
-**[下載 · Download GVSG Mesh 0.5.1](https://github.com/ccdevprj/PS2GVSG-HKRevival/releases/tag/v0.5.1)**　·　[Android](Android.md)　·　[台灣繁中 / 日本語](#quick-guides)
+**[下載 · Download GVSG Mesh 0.5.2](https://github.com/ccdevprj/PS2GVSG-HKRevival/releases/tag/v0.5.2)**　·　[Android](Android.md)　·　[台灣繁中 / 日本語](#quick-guides)
 
 | 用途 · Choose a download | 檔案 · Release asset |
 | --- | --- |
-| 單機翻譯 · Offline patching | `GVSG-translations-2026.12.29.2.zip` · Python 3.10+ |
-| 四人對戰 · Desktop 2v2 | GVSG Mesh 0.5.1 · macOS ARM64 / Windows x64 / Linux x64 or ARM64 |
-| 匯入及連線測試 · Import and room checks | GVSG Mesh 0.5.1 · Android 9+ ARM64 |
+| 單機翻譯 · Offline patching | `GVSG-translations-2026.12.30.1.zip` · Python 3.10+ |
+| 四人對戰 · Desktop 2v2 | GVSG Mesh 0.5.2 · macOS ARM64 / Windows x64 / Linux x64 or ARM64 |
+| 匯入及連線測試 · Import and room checks | GVSG Mesh 0.5.2 · Android 9+ ARM64 |
 | 檔案核對 · Verify downloads | `SHA256SUMS.txt` |
 
-**翻譯套裝 · Translation set 2026.12.29.2**　HK hk05 · TW d2 · EN d2  
+**翻譯套裝 · Translation set 2026.12.30.1**　HK hk06 · TW d3 · EN d3  
 **日版 PS2 · Japanese PS2**　SLPS-25419 v1.01
 
-香港版包括對白、任務及介面，今次修訂統一「紅彗星」和「SIDE 7」的寫法。台灣版及英文版只涵蓋部分選單及系統訊息。仍有部分日文。遊戲、BIOS 和模擬器需自備。  
-HK includes dialogue, missions and interface text. This update standardizes 紅彗星 and SIDE 7 in the HK campaign. TW and English cover menus and system messages only. Some Japanese text remains. Supply your own game, BIOS and emulator.
+三個版本都更新咗隨機機師名同標題畫面後嘅預設排名。輸入機師名稱時揀「隨機」，再按 ○ 就可以換名。港版包括部分對話同任務。台版同英文版包括部分選單、系統訊息同故事開場。仍有部分日文。遊戲、BIOS 同模擬器需自備。  
+All three editions now localize random pilot names and the default rankings after the title. Choose Auto at name entry and press ○ again to cycle. HK includes dialogue and missions. TW and English cover parts of the menus, system messages and opening story. Some Japanese text remains. Supply your own game, BIOS and emulator.
 
 下載後，用發佈頁的 SHA-256 核對 `SHA256SUMS.txt`，再按檔名核對 ZIP 或 APK。核對失敗請勿使用。  
 First check `SHA256SUMS.txt` against the SHA-256 on the release page. Then match your ZIP or APK by filename. If the hashes differ, stop and download again.
@@ -34,32 +34,35 @@ First check `SHA256SUMS.txt` against the SHA-256 on the release page. Then match
 3. **跟朋友玩**　Mesh 已包括同一套補丁。選擇原碟及翻譯語言，開房或加入時會另存副本。也可以直接選擇下表核對無誤的譯本。  
    **Playing with friends**　Mesh includes the same patches. Select the original and a patch language. Mesh makes a separate copy when you host or join. An imported ISO matching the table keeps its own game language.
 
-<img src="Patcher.png" width="640" alt="GVSG Mesh 0.5.1 desktop ISO and patch language controls" />
+畫面示例來自上一版，版本號以本頁為準。  
+Screenshots show the previous interface. Use the version numbers above.
+
+<img src="Patcher.png" width="640" alt="GVSG Mesh desktop ISO and patch language controls" />
 
 *圖中的檔名和網絡地址只供示範。請選擇本機 ISO 或貼上完整路徑，並選擇自己的區域網絡。*  
 *The screenshots use an example filename and LAN address. Browse for your ISO or paste its full path, then select your own network.*
 
 ## 四人對戰 · Desktop LAN 2v2
 
-四位玩家各用一部電腦，在同一個可信任的私人區域網絡使用 **GVSG Mesh 0.5.1**。全房可混用港、台及英文譯本。介面、遊戲、溝通及房間語言可分開選擇。  
+四位玩家各用一部電腦，在同一個可信任的私人區域網絡使用 **GVSG Mesh 0.5.2**。全房可混用港、台及英文譯本。介面、遊戲、溝通及房間語言可分開選擇。  
 Use **four desktops on one trusted LAN**, all with the same game, Mesh version and mode. Each player has their own view. HK, TW and English ISOs work together. You can switch the interface between 香港繁中, 台灣繁中 and English independently of the ISO, spoken language and room preference.
 
 解壓縮整個套裝，開啟程式，保留本機瀏覽器控制頁。  
 Extract the whole desktop ZIP and keep the local control page open. On Apple silicon open `GVSG Mesh.app` (ad hoc signature), on Windows x64 run `GVSGMesh.exe` (unsigned), or on Linux start `./gvsgmesh` from the folder for your architecture.
 
-<img src="Mesh-Lobby.png" width="720" alt="GVSG Mesh 0.5.1 香港繁中四人對戰設定" />
+<img src="Mesh-Lobby.png" width="720" alt="GVSG Mesh 香港繁中四人對戰設定" />
 
 <details>
 <summary>台灣繁中 · 查看對戰設定</summary>
 
-<img src="Mesh-TW.png" width="720" alt="GVSG Mesh 0.5.1 台灣繁中介面" />
+<img src="Mesh-TW.png" width="720" alt="GVSG Mesh 台灣繁中介面" />
 
 </details>
 
 <details>
 <summary>English · View desktop setup</summary>
 
-<img src="Mesh-EN.png" width="720" alt="GVSG Mesh 0.5.1 desktop setup in English" />
+<img src="Mesh-EN.png" width="720" alt="GVSG Mesh desktop setup in English" />
 
 </details>
 
@@ -130,9 +133,9 @@ Ground and space use different rosters. Gouf and Dom are ground units. Rick Dom 
 
 ## 台灣繁中 · 日本語
 
-**台灣繁中**　香港版收錄部分對話與任務，台灣版和英文版僅翻譯部分選單及系統訊息。部分內容仍為日文。請核對自己備份的日版 SLPS-25419 v1.01 原始 ISO 與下方 SHA-256。單機版請解壓縮翻譯套件，使用 Python 3.10 以上版本執行 `apply.py`，台灣版選 `GvZ-zh-TW.bps`。更新或切換語言時請從原始 ISO 重新製作。四人對戰請在同一個可信任的區域網路上，使用四台電腦、GVSG Mesh 0.5.1、PCSX2 2.8.2 和各自的 4 MiB BIOS。可混用三種譯本。房主建立私人房間，其他人貼上邀請後加入。投票選擇場地後選機體。選「高薩克」再選「高薩克改 · 光束發射器」即可使用高薩克改。對戰中一人離線，其餘三人同步一致時可由電腦接手。第二人離線、紀錄不符或逾時即結束，電腦接手後請另開新房。Android 僅支援套用補丁及房間測試，未支援 iOS 和 iPadOS。
+**台灣繁中**　香港版收錄部分對話與任務，台灣版和英文版包括部分選單、系統訊息、開場故事、隨機駕駛員姓名及預設排名。部分內容仍為日文。請核對自己備份的日版 SLPS-25419 v1.01 原始 ISO 與下方 SHA-256。單機版請解壓縮翻譯套件，使用 Python 3.10 以上版本執行 `apply.py`，台灣版選 `GvZ-zh-TW.bps`。更新或切換語言時請從原始 ISO 重新製作。四人對戰請在同一個可信任的區域網路上，使用四台電腦、GVSG Mesh 0.5.2、PCSX2 2.8.2 和各自的 4 MiB BIOS。可混用三種譯本。房主建立私人房間，其他人貼上邀請後加入。投票選擇場地後選機體。選「高薩克」再選「高薩克改 · 光束發射器」即可使用高薩克改。對戰中一人離線，其餘三人同步一致時可由電腦接手。第二人離線、紀錄不符或逾時即結束，電腦接手後請另開新房。Android 僅支援套用補丁及房間測試，未支援 iOS 和 iPadOS。
 
-**日本語**　香港版は会話やミッションも対象です。台湾版と英語版はメニューとシステムメッセージの一部のみを翻訳しています。一部に日本語が残ります。ご自身の日本版 SLPS-25419 v1.01 から作成した未変更の ISO と下記の SHA-256 を照合してください。オフライン用には翻訳 ZIP を展開し、Python 3.10 以降で `apply.py` を実行します。更新や言語変更の際は必ず元の ISO から作り直してください。対戦は同じ信頼できる LAN 上の PC 4台で行い、各自が GVSG Mesh 0.5.1、PCSX2 2.8.2、4 MiB の BIOS を用意します。翻訳言語はプレイヤーごとに選べます。非公開ルームの招待を仲間だけに送り、ステージ投票後に機体と武器を選んでください。対戦中に1人が切断した場合、残る3人の記録が一致すると CPU が引き継ぎます。2人目の切断、記録の不一致、タイムアウトで試合は終了します。CPU が引き継いだ試合の後は新しいルームを作成してください。Android はパッチ適用と接続テストのみ対応し、iOS と iPadOS は非対応です。
+**日本語**　香港版は会話やミッションも対象です。台湾版と英語版はメニューやシステムメッセージの一部、冒頭の物語、ランダムなパイロット名、初期ランキングに対応しています。一部に日本語が残ります。ご自身の日本版 SLPS-25419 v1.01 から作成した未変更の ISO と下記の SHA-256 を照合してください。オフライン用には翻訳 ZIP を展開し、Python 3.10 以降で `apply.py` を実行します。更新や言語変更の際は必ず元の ISO から作り直してください。対戦は同じ信頼できる LAN 上の PC 4台で行い、各自が GVSG Mesh 0.5.2、PCSX2 2.8.2、4 MiB の BIOS を用意します。翻訳言語はプレイヤーごとに選べます。非公開ルームの招待を仲間だけに送り、ステージ投票後に機体と武器を選んでください。対戦中に1人が切断した場合、残る3人の記録が一致すると CPU が引き継ぎます。2人目の切断、記録の不一致、タイムアウトで試合は終了します。CPU が引き継いだ試合の後は新しいルームを作成してください。Android はパッチ適用と接続テストのみ対応し、iOS と iPadOS は非対応です。
 
 <a id="disc-checks"></a>
 
@@ -147,15 +150,15 @@ CRC-32 `20DBFDC4`
 
 | 譯本 · Language | 修訂 · Revision | PCSX2 CRC | ISO CRC-32 | 翻譯版 · Translated ISO SHA-256 |
 | --- | --- | --- | --- | --- |
-| zh-HK | hk05 | `7742420E` | `8A0C1ED2` | `58c757ac4566f6259c84198ba8ce9ce0650674e79b9533671aae50642604d0f7` |
-| zh-TW | d2 | `C391EF24` | `E5F6AF9B` | `3c74e3972fa0eee833c5f6757c58cb009918ffa244e8bb548a3ac814bccc2f54` |
-| en | d2 | `F4E50D23` | `06B9ABC1` | `42555cde4251de0ce0e2e2f10b1b33b085fd9dc0a5c9c97add66c05dbae9eac4` |
+| zh-HK | hk06 | `74822D21` | `A3BF274F` | `df27de4d2c57571c960c1b306b013b1ca18058948830c0254b46a46d5c91cf4a` |
+| zh-TW | d3 | `F1126652` | `511178E4` | `5a1fbfaca4f7e75711234bb7b82cad40a32c540a9f5cb7d10c312f3e519acade` |
+| en | d3 | `F60BAB05` | `860D9FAA` | `0c19276dff921fb74e78df21f6a1bbfbd51dd97784a25f197bc01b10fdb914e4` |
 
 | 補丁 · Patch | BPS SHA-256 |
 | --- | --- |
-| `GvZ-zh-HK.bps` | `d17a0d3272a12ae23acd1ff24898a9b91ec9007609f99f4f8491837846935ace` |
-| `GvZ-zh-TW.bps` | `87f598eb464e71276744fea2fadbd99a26227b31a43f0925d3803924ef2fd69d` |
-| `GvZ-en.bps` | `6868ce67928416cb264150b662e9833456f624c8494903624e832e6bbaa56db4` |
+| `GvZ-zh-HK.bps` | `c79230d57b32f4b2b1a42f39f8865abe969e2a03d47d730fd2be585eb118f76b` |
+| `GvZ-zh-TW.bps` | `af5e4d722b9cecc4f0c60aab8250b29387c422b5f44a58e515ecb2e2dbde85e2` |
+| `GvZ-en.bps` | `8b80dae3e519357f59e50be11847abe29b9d26e940501ec5960c8495a23aa742` |
 
 ## 測試範圍 · What was tested
 
@@ -163,7 +166,7 @@ CRC-32 `20DBFDC4`
 
 Automated four-peer voting covered 2,308 eligible stage, unit and weapon combinations across 40 stages. The previous Mesh 0.5.0 test used four Linux ARM64 virtual machines with mixed HK, TW and English copies on **Jaburo only**. During combat the host disconnected, Mesh took over and all three remaining players finished with matching results.
 
-No full battle was repeated for Mesh 0.5.1. Full matches on Windows, native macOS, Linux x64 or four physical PCs were outside that test. Voice, rematches, physical controllers, Android devices and physical PS2 hardware were also outside its scope.
+No full battle was repeated for Mesh 0.5.2. Full matches on Windows, native macOS, Linux x64 or four physical PCs were outside that test. Voice, rematches, physical controllers, Android devices and physical PS2 hardware were also outside its scope.
 
 ## 翻譯與授權 · Translations and licensing
 
