@@ -1,15 +1,15 @@
 # PS2 · Gundam vs. Zeta Gundam
 
-**[下載 · Download GVSG Mesh 0.5.3](https://github.com/ccdevprj/PS2GVSG-HKRevival/releases/tag/v0.5.3)**　·　[Android](Android.md)　·　[台灣繁中 / 日本語](#quick-guides)
+**[下載 · Download GVSG Mesh 0.5.5](https://github.com/ccdevprj/PS2GVSG-HKRevival/releases/tag/v0.5.5)**　·　[Android](Android.md)　·　[台灣繁中 / 日本語](#quick-guides)
 
 | 用途 · Choose a download | 檔案 · Release asset |
 | --- | --- |
-| 單機翻譯 · Offline patching | `GVSG-translations-2026.12.30.2.zip` · macOS 12+ Universal / Windows x64 / Python 3.10+ |
-| 四人對戰 · Desktop 2v2 | GVSG Mesh 0.5.3 · macOS ARM64 / Windows x64 / Linux x64 or ARM64 |
-| 匯入及連線測試 · Import and room checks | GVSG Mesh 0.5.3 · Android 9+ ARM64 |
+| 單機翻譯 · Offline patching | `GVSG-translations-2026.12.30.4.zip` · macOS 12+ Universal / Windows x64 / Python 3.10+ |
+| 四人對戰 · Desktop 2v2 | GVSG Mesh 0.5.5 · macOS ARM64 / Windows x64 / Linux x64 or ARM64 |
+| 匯入及連線測試 · Import and room checks | GVSG Mesh 0.5.5 · Android 9+ ARM64 |
 | 檔案核對 · Verify downloads | `SHA256SUMS.txt` |
 
-**翻譯套裝 · Translation set 2026.12.30.2**　HK hk07 · TW d4 · EN d4  
+**翻譯套裝 · Translation set 2026.12.30.4**　HK hk09 · TW d6 · EN d6  
 **日版 PS2 · Japanese PS2**　SLPS-25419 v1.01
 
 **每種語言只需一個 ISO · One ISO per language**
@@ -19,8 +19,13 @@
 - **Offline**　Start the ISO directly. At the main menu press **SELECT** on controller 1. Use ↑↓ to choose, ←→ to change, △ to reset all and × to close. Keep a separate save.
 - **LAN**　Update all four desktop Mesh clients and choose the same ISO you use offline. Languages can differ. Mesh clears all seven built-in cheats, disables their menu and checks the lock throughout each battle and rematch. A failed check stops play. To play offline again, close Mesh and start the ISO fresh. Skip old save states.
 
-三個版本都更新咗隨機機師名同標題畫面後嘅預設排名。輸入機師名稱時揀「隨機」，再按 ○ 就可以換名。港版包括部分對話同任務。台版同英文版包括部分選單、系統訊息同故事開場。仍有部分日文。遊戲、BIOS 同模擬器需自備。  
-All three editions now localize random pilot names and the default rankings after the title. Choose Auto at name entry and press ○ again to cycle. HK includes dialogue and missions. TW and English cover parts of the menus, system messages and opening story. Some Japanese text remains. Supply your own game, BIOS and emulator.
+### 今次更新 · What changed
+
+三個版本都清走咗戰鬥畫面陣營名後面多出嚟嘅「ズ」，亦補上連線提示同按鍵說明。台版同英文版新增戰役對白、任務目標、機體、機師資料同結局等譯文。  
+All three editions remove the stray ズ from the Zeon/Titans battle HUD and add connection prompts and controller labels. TW and English coverage now includes campaign dialogue, mission objectives, units, pilot profiles and endings. Some text still needs proofreading, particularly English campaign dialogue.
+
+輸入機師名時揀「隨機」或 Auto，再按 ○ 換名。仍有部分日文，請自備遊戲、BIOS 同模擬器。  
+Choose Auto at pilot name entry and press ○ again to cycle names. Some Japanese remains. Supply your own game, BIOS and emulator.
 
 下載後，用發佈頁的 SHA-256 核對 `SHA256SUMS.txt`，再按檔名核對 ZIP 或 APK。核對失敗請勿使用。  
 First check `SHA256SUMS.txt` against the SHA-256 on the release page. Then match your ZIP or APK by filename. If the hashes differ, stop and download again.
@@ -51,7 +56,7 @@ Screenshots show an earlier interface. Use the version numbers above.
 
 ## 四人對戰 · Desktop LAN 2v2
 
-四位玩家各用一部電腦，在同一個可信任的私人區域網絡使用 **GVSG Mesh 0.5.3**。全房可混用港、台及英文譯本。介面、遊戲、溝通及房間語言可分開選擇。  
+四位玩家各用一部電腦，在同一個可信任的私人區域網絡使用 **GVSG Mesh 0.5.5**。全房可混用港、台及英文譯本。介面、遊戲、溝通及房間語言可分開選擇。  
 Use **four desktops on one trusted LAN**, all with the same game, Mesh version and mode. Each player has their own view. HK, TW and English ISOs work together. You can switch the interface between 香港繁中, 台灣繁中 and English independently of the ISO, spoken language and room preference.
 
 解壓縮整個套裝，開啟程式，保留本機瀏覽器控制頁。  
@@ -140,9 +145,9 @@ Ground and space use different rosters. Gouf and Dom are ground units. Rick Dom 
 
 ## 台灣繁中 · 日本語
 
-**台灣繁中**　香港版收錄部分對話與任務，台灣版和英文版包括部分選單、系統訊息、開場故事、隨機駕駛員姓名及預設排名。部分內容仍為日文。請核對自己備份的日版 SLPS-25419 v1.01 原始 ISO 與下方 SHA-256。單機版請解壓縮翻譯套件，使用 Python 3.10 以上版本執行 `apply.py`，台灣版選 `GvZ-zh-TW.bps`。更新或切換語言時請從原始 ISO 重新製作。四人對戰請在同一個可信任的區域網路上，使用四台電腦、GVSG Mesh 0.5.3、PCSX2 2.8.2 和各自的 4 MiB BIOS。可混用三種譯本。房主建立私人房間，其他人貼上邀請後加入。投票選擇場地後選機體。選「高薩克」再選「高薩克改 · 光束發射器」即可使用高薩克改。對戰中一人離線，其餘三人同步一致時可由電腦接手。第二人離線、紀錄不符或逾時即結束，電腦接手後請另開新房。Android 僅支援套用補丁及房間測試，未支援 iOS 和 iPadOS。
+**台灣繁中**　三種語言都已修正戰鬥畫面陣營名稱後多出的「ズ」，並補上連線提示與按鍵說明。台灣版與英文版擴充了戰役對話、任務目標、機體、駕駛員資料和結局的翻譯。部分內容仍為日文。請核對自己備份的日版 SLPS-25419 v1.01 原始 ISO 與下方 SHA-256。單機版請解壓縮翻譯套件，在 Apps 資料夾中選取對應的修補程式，或以 Python 3.10 以上版本執行 `apply.py`，台灣版選 `GvZ-zh-TW.bps`。更新或切換語言時請從原始 ISO 重新製作。四人對戰請在同一個可信任的區域網路上，使用四台電腦、GVSG Mesh 0.5.5、PCSX2 2.8.2 和各自的 4 MiB BIOS。可混用三種譯本。房主建立私人房間，其他人貼上邀請後加入。投票選擇場地後選機體。選「高薩克」再選「高薩克改 · 光束發射器」即可使用高薩克改。對戰中一人離線，其餘三人同步一致時可由電腦接手。第二人離線、紀錄不符或逾時即結束，電腦接手後請另開新房。Android 僅支援套用補丁及房間測試，未支援 iOS 和 iPadOS。
 
-**日本語**　香港版は会話やミッションも対象です。台湾版と英語版はメニューやシステムメッセージの一部、冒頭の物語、ランダムなパイロット名、初期ランキングに対応しています。一部に日本語が残ります。ご自身の日本版 SLPS-25419 v1.01 から作成した未変更の ISO と下記の SHA-256 を照合してください。オフライン用には翻訳 ZIP を展開し、Python 3.10 以降で `apply.py` を実行します。更新や言語変更の際は必ず元の ISO から作り直してください。対戦は同じ信頼できる LAN 上の PC 4台で行い、各自が GVSG Mesh 0.5.3、PCSX2 2.8.2、4 MiB の BIOS を用意します。翻訳言語はプレイヤーごとに選べます。非公開ルームの招待を仲間だけに送り、ステージ投票後に機体と武器を選んでください。対戦中に1人が切断した場合、残る3人の記録が一致すると CPU が引き継ぎます。2人目の切断、記録の不一致、タイムアウトで試合は終了します。CPU が引き継いだ試合の後は新しいルームを作成してください。Android はパッチ適用と接続テストのみ対応し、iOS と iPadOS は非対応です。
+**日本語**　全言語で戦闘中の勢力名に残っていた「ズ」を修正しました。台湾版と英語版では、ミッション、会話、機体・パイロット情報などの翻訳を追加しました。一部に日本語が残ります。ご自身の日本版 SLPS-25419 v1.01 から作成した未変更の ISO と下記の SHA-256 を照合してください。オフライン用には翻訳 ZIP を展開し、Python 3.10 以降で `apply.py` を実行します。更新や言語変更の際は必ず元の ISO から作り直してください。対戦は同じ信頼できる LAN 上の PC 4台で行い、各自が GVSG Mesh 0.5.5、PCSX2 2.8.2、4 MiB の BIOS を用意します。翻訳言語はプレイヤーごとに選べます。非公開ルームの招待を仲間だけに送り、ステージ投票後に機体と武器を選んでください。対戦中に1人が切断した場合、残る3人の記録が一致すると CPU が引き継ぎます。2人目の切断、記録の不一致、タイムアウトで試合は終了します。CPU が引き継いだ試合の後は新しいルームを作成してください。Android はパッチ適用と接続テストのみ対応し、iOS と iPadOS は非対応です。
 
 <a id="disc-checks"></a>
 
@@ -157,15 +162,15 @@ CRC-32 `20DBFDC4`
 
 | 譯本 · Language | 修訂 · Revision | PCSX2 CRC | ISO CRC-32 | 翻譯版 · Translated ISO SHA-256 |
 | --- | --- | --- | --- | --- |
-| zh-HK | hk07 | `B3C4F0BE` | `4EF441D2` | `cfc57e0eb5d77e16684d740b68751f98aeafa0d209b47ae57dc554815e0a417e` |
-| zh-TW | d4 | `C4206374` | `D2308E7D` | `a033260cb9853db22eab0b0e861aeebae77059e4668b1747cb56906654d71eba` |
-| en | d4 | `EF33D7DF` | `F0C741C9` | `b4325e0eae27da05c376c2619abe913396f35384774f455995dafd9bc8614c22` |
+| zh-HK | hk09 | `7EEF7E6B` | `DF32BB2C` | `e80821a1fe0bd252e37244e6c86306326e1dac9424b057b1860f65153ad3c33c` |
+| zh-TW | d6 | `7E988DAE` | `8740A804` | `aa2eaa9d2961c9fb975cffb713f7f56d921ab1d7b9bed79d796f7111fafb1784` |
+| en | d6 | `ADEB8E36` | `9AC592BA` | `0edac0508435a0945b59ba93fd49bafffeab5b3a249a9dd34d21a2fcd897fb1f` |
 
 | 補丁 · Patch | BPS SHA-256 |
 | --- | --- |
-| `GvZ-zh-HK.bps` | `75ebb1bb3ee46dceb9e8d2d898f04b84f96b56eca98d08cdbb758a9f80258565` |
-| `GvZ-zh-TW.bps` | `df53af691981274c0ead4ba67694bd7380bacffdacb2bd33e587c9fa3f85abfb` |
-| `GvZ-en.bps` | `484dd5502a8b1252ce414e9be903db67e27b49e2c8219c2b45d299b7dd057803` |
+| `GvZ-zh-HK.bps` | `00667b30a8024b6806ac8f189867abb04c87afb0ed4d0f362831e1676ba4a487` |
+| `GvZ-zh-TW.bps` | `464f44c357e09f3b42c27812a07bdcad43e2ec2a847b437298ee74ed40f64cb9` |
+| `GvZ-en.bps` | `28537ffa0f3d6d4290aacb675e718983b1dbd0860f61a1b65767917820b721d5` |
 
 ## 測試範圍 · What was tested
 
