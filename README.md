@@ -1,34 +1,51 @@
 # PS2 · Gundam vs. Zeta Gundam
 
-**[下載 · Download GVSG Mesh 0.5.5](https://github.com/ccdevprj/PS2GVSG-HKRevival/releases/tag/v0.5.5)**　·　[Android](Android.md)　·　[台灣繁中 / 日本語](#quick-guides)
+**[下載 · Download GVSG Mesh 0.5.6](https://github.com/ccdevprj/PS2GVSG-HKRevival/releases/tag/v0.5.6)**　·　[Android](Android.md)　·　[台灣繁中 / 日本語](#quick-guides)
 
 | 用途 · Choose a download | 檔案 · Release asset |
 | --- | --- |
-| 單機翻譯 · Offline patching | `GVSG-translations-2026.12.30.4.zip` · macOS 12+ Universal / Windows x64 / Python 3.10+ |
-| 四人對戰 · Desktop 2v2 | GVSG Mesh 0.5.5 · macOS ARM64 / Windows x64 / Linux x64 or ARM64 |
-| 匯入及連線測試 · Import and room checks | GVSG Mesh 0.5.5 · Android 9+ ARM64 |
+| 單機翻譯 · Offline patching | `GVSG-Patchers-HK-v11-TW-v8-EN-v8.zip` · macOS 12+ Universal / Windows x64 / Python 3.10+ |
+| 四人對戰 · Desktop 2v2 | GVSG Mesh 0.5.6 · macOS ARM64 / Windows x64 / Linux x64 or ARM64 |
+| 匯入及連線測試 · Import and room checks | GVSG Mesh 0.5.6 · Android 9+ ARM64 |
 | 檔案核對 · Verify downloads | `SHA256SUMS.txt` |
 
-**翻譯套裝 · Translation set 2026.12.30.4**　HK hk09 · TW d6 · EN d6  
+**HK v11 · TW v8 · EN v8**　·　[遊戲畫面 · Gameplay](#gameplay)  
 **日版 PS2 · Japanese PS2**　SLPS-25419 v1.01
 
 **每種語言只需一個 ISO · One ISO per language**
 
-- **單機**　直接開啟譯本，在主選單用 1P 按 **SELECT** 開秘技選單。↑↓ 揀項目，←→ 改設定，△ 全關，× 返回。請另存進度。
+- **單機**　直接開啟譯本，喺主選單或者宇宙世紀時間軸等游標可以移動時，用 1P 按 **SELECT** 開秘技選單。↑↓ 揀項目，←→ 改設定，△ 全關，× 返回。請另存進度。
 - **連線**　四人更新至同一版電腦 Mesh，各自匯入平時單機用嘅譯本。每人可以用唔同語言。開局同留房再戰都會自動清除七項秘技並鎖住選單。檢查失敗會停止對戰。
-- **Offline**　Start the ISO directly. At the main menu press **SELECT** on controller 1. Use ↑↓ to choose, ←→ to change, △ to reset all and × to close. Keep a separate save.
+- **Offline**　Start the ISO directly. At the main menu or on the idle UC timeline, press **SELECT** on controller 1. Use ↑↓ to choose, ←→ to change, △ to reset all and × to close. Keep a separate save.
 - **LAN**　Update all four desktop Mesh clients and choose the same ISO you use offline. Languages can differ. Mesh clears all seven built-in cheats, disables their menu and checks the lock throughout each battle and rematch. A failed check stops play. To play offline again, close Mesh and start the ISO fresh. Skip old save states.
 
 ### 今次更新 · What changed
 
-三個版本都清走咗戰鬥畫面陣營名後面多出嚟嘅「ズ」，亦補上連線提示同按鍵說明。台版同英文版新增戰役對白、任務目標、機體、機師資料同結局等譯文。  
-All three editions remove the stray ズ from the Zeon/Titans battle HUD and add connection prompts and controller labels. TW and English coverage now includes campaign dialogue, mission objectives, units, pilot profiles and endings. Some text still needs proofreading, particularly English campaign dialogue.
+揀「宇宙世紀模式」→「新遊戲」→「奧干」，打完第一戰就會見到新字幕。今次補齊六段過場嘅 48 行字幕，亦翻譯咗「作戰說明」同 □ 鍵嘅 MS 強化提示。入過「各項設定」之後，秘技選項仍然保留。按 × 關閉秘技選單再揀任務。
+
+Start a new AEUG campaign in Universal Century Mode to see the new subtitles after the first battle. All three languages now cover 48 lines across six scenes, the briefing heading and the □ upgrade prompt. Returning from Settings keeps your offline choices. Close the panel with × before selecting a mission.
+
+**更新前 · Before updating**　先備份遊戲存檔，由原裝日版重新製作譯本。請勿讀取舊版即時存檔。  
+Back up your memory card, patch a clean Japanese disc and boot the new image directly. Skip old save states. All four players should update Mesh.
 
 輸入機師名時揀「隨機」或 Auto，再按 ○ 換名。仍有部分日文，請自備遊戲、BIOS 同模擬器。  
 Choose Auto at pilot name entry and press ○ again to cycle names. Some Japanese remains. Supply your own game, BIOS and emulator.
 
 下載後，用發佈頁的 SHA-256 核對 `SHA256SUMS.txt`，再按檔名核對 ZIP 或 APK。核對失敗請勿使用。  
 First check `SHA256SUMS.txt` against the SHA-256 on the release page. Then match your ZIP or APK by filename. If the hashes differ, stop and download again.
+
+<a id="gameplay"></a>
+
+## 遊戲畫面 · Gameplay
+
+PCSX2 2.8.2　·　HK v11 · TW v8 · EN v8　·　[按此下載 · Download](https://github.com/ccdevprj/PS2GVSG-HKRevival/releases/tag/v0.5.6)
+
+| 宇宙世紀模式 · Universal Century | 戰役與對戰 · Missions and combat |
+| --- | --- |
+| [![Space battle](Space-HK-v11.png)](Space-HK-v11.png)<br>香港繁中 · 宇宙戰 | [![Second sortie](Sortie-EN-v8.png)](Sortie-EN-v8.png)<br>English · Green Noa 1 |
+| [![Cantonese story subtitles](Story-HK-v11.png)](Story-HK-v11.png)<br>香港繁中 · 戰後過場 | [![Campaign timeline](Timeline-TW-v8.png)](Timeline-TW-v8.png)<br>台灣繁中 · 任務時間軸 |
+| [![Mission briefing](Briefing-TW-v8.png)](Briefing-TW-v8.png)<br>台灣繁中 · 黑色鋼彈 | [![Upgrade prompt](Upgrade-HK-v11.png)](Upgrade-HK-v11.png)<br>香港繁中 · MS 強化 |
+| [![Practice menu on the timeline](Practice-EN-v8.png)](Practice-EN-v8.png)<br>English · Offline practice | [![Second mission HUD](Battle-HK-v11.png)](Battle-HK-v11.png)<br>香港繁中 · 黑色高達 |
 
 ## 製作翻譯版 · Patch your disc
 
@@ -38,7 +55,7 @@ First check `SHA256SUMS.txt` against the SHA-256 on the release page. Then match
    **Patch your ISO**　Extract the translation ZIP. Under Apps, pick your platform and language, double-click the disc icon and save a new file. For Linux or command-line use, run this Python 3.10+ example from the extracted folder. On Windows use `py -3` in place of `python3`.
 
    ```sh
-   python3 apply.py "Original.iso" GvZ-zh-HK.bps "GvZ-zh-HK.iso"
+   python3 apply.py "Original.iso" GvZ-zh-HK-v11.bps "GvZ-zh-HK-v11.iso"
    ```
 
    台灣版及英文版請按下表更換 BPS 檔及輸出檔名。完成核對後，用模擬器開啟新 ISO。  
@@ -46,17 +63,11 @@ First check `SHA256SUMS.txt` against the SHA-256 on the release page. Then match
 3. **跟朋友玩**　Mesh 已包括同一套補丁。選擇原碟及翻譯語言，開房或加入時會另存副本。也可以直接選擇下表核對無誤的譯本。  
    **Playing with friends**　Mesh includes the same patches. Select the original and a patch language. Mesh makes a separate copy when you host or join. An imported ISO matching the table keeps its own game language.
 
-畫面示例來自較早版本，版本號以本頁為準。  
-Screenshots show an earlier interface. Use the version numbers above.
-
 <img src="Patcher.png" width="640" alt="GVSG Mesh desktop ISO and patch language controls" />
-
-*圖中的檔名和網絡地址只供示範。請選擇本機 ISO 或貼上完整路徑，並選擇自己的區域網絡。*  
-*The screenshots use an example filename and LAN address. Browse for your ISO or paste its full path, then select your own network.*
 
 ## 四人對戰 · Desktop LAN 2v2
 
-四位玩家各用一部電腦，在同一個可信任的私人區域網絡使用 **GVSG Mesh 0.5.5**。全房可混用港、台及英文譯本。介面、遊戲、溝通及房間語言可分開選擇。  
+四位玩家各用一部電腦，在同一個可信任的私人區域網絡使用 **GVSG Mesh 0.5.6**。全房可混用港、台及英文譯本。介面、遊戲、溝通及房間語言可分開選擇。  
 Use **four desktops on one trusted LAN**, all with the same game, Mesh version and mode. Each player has their own view. HK, TW and English ISOs work together. You can switch the interface between 香港繁中, 台灣繁中 and English independently of the ISO, spoken language and room preference.
 
 解壓縮整個套裝，開啟程式，保留本機瀏覽器控制頁。  
@@ -145,9 +156,9 @@ Ground and space use different rosters. Gouf and Dom are ground units. Rick Dom 
 
 ## 台灣繁中 · 日本語
 
-**台灣繁中**　三種語言都已修正戰鬥畫面陣營名稱後多出的「ズ」，並補上連線提示與按鍵說明。台灣版與英文版擴充了戰役對話、任務目標、機體、駕駛員資料和結局的翻譯。部分內容仍為日文。請核對自己備份的日版 SLPS-25419 v1.01 原始 ISO 與下方 SHA-256。單機版請解壓縮翻譯套件，在 Apps 資料夾中選取對應的修補程式，或以 Python 3.10 以上版本執行 `apply.py`，台灣版選 `GvZ-zh-TW.bps`。更新或切換語言時請從原始 ISO 重新製作。四人對戰請在同一個可信任的區域網路上，使用四台電腦、GVSG Mesh 0.5.5、PCSX2 2.8.2 和各自的 4 MiB BIOS。可混用三種譯本。房主建立私人房間，其他人貼上邀請後加入。投票選擇場地後選機體。選「高薩克」再選「高薩克改 · 光束發射器」即可使用高薩克改。對戰中一人離線，其餘三人同步一致時可由電腦接手。第二人離線、紀錄不符或逾時即結束，電腦接手後請另開新房。Android 僅支援套用補丁及房間測試，未支援 iOS 和 iPadOS。
+**台灣繁中**　宇宙世紀模式新增六段過場字幕、作戰說明標題與機體強化提示。離開設定後，秘技選項會保留。等時間軸可以操作後按 SELECT，再按 × 關閉。請用自己的日版原始 ISO 重新套用補丁。連線時，四人都要使用同一版 Mesh。
 
-**日本語**　全言語で戦闘中の勢力名に残っていた「ズ」を修正しました。台湾版と英語版では、ミッション、会話、機体・パイロット情報などの翻訳を追加しました。一部に日本語が残ります。ご自身の日本版 SLPS-25419 v1.01 から作成した未変更の ISO と下記の SHA-256 を照合してください。オフライン用には翻訳 ZIP を展開し、Python 3.10 以降で `apply.py` を実行します。更新や言語変更の際は必ず元の ISO から作り直してください。対戦は同じ信頼できる LAN 上の PC 4台で行い、各自が GVSG Mesh 0.5.5、PCSX2 2.8.2、4 MiB の BIOS を用意します。翻訳言語はプレイヤーごとに選べます。非公開ルームの招待を仲間だけに送り、ステージ投票後に機体と武器を選んでください。対戦中に1人が切断した場合、残る3人の記録が一致すると CPU が引き継ぎます。2人目の切断、記録の不一致、タイムアウトで試合は終了します。CPU が引き継いだ試合の後は新しいルームを作成してください。Android はパッチ適用と接続テストのみ対応し、iOS と iPadOS は非対応です。
+**日本語**　宇宙世紀モードのイベント字幕、作戦説明の見出し、機体強化の案内を各言語に翻訳しました。設定画面から戻ってもオフライン用の設定が保持されます。日本版の未変更の ISO にパッチを適用し、古いステートを読み込まずに起動してください。通信対戦では全員が同じバージョンの Mesh を使用してください。
 
 <a id="disc-checks"></a>
 
@@ -162,24 +173,21 @@ CRC-32 `20DBFDC4`
 
 | 譯本 · Language | 修訂 · Revision | PCSX2 CRC | ISO CRC-32 | 翻譯版 · Translated ISO SHA-256 |
 | --- | --- | --- | --- | --- |
-| zh-HK | hk09 | `7EEF7E6B` | `DF32BB2C` | `e80821a1fe0bd252e37244e6c86306326e1dac9424b057b1860f65153ad3c33c` |
-| zh-TW | d6 | `7E988DAE` | `8740A804` | `aa2eaa9d2961c9fb975cffb713f7f56d921ab1d7b9bed79d796f7111fafb1784` |
-| en | d6 | `ADEB8E36` | `9AC592BA` | `0edac0508435a0945b59ba93fd49bafffeab5b3a249a9dd34d21a2fcd897fb1f` |
+| zh-HK | v11 | `5AD97A88` | `05800A09` | `e73b14bc905d839e6fc1cee0abb7b8ef446e1fa510ba4e0381fa11740b0e7379` |
+| zh-TW | v8 | `5AF3244C` | `5C1BF89A` | `4fb86d137c663b6a1cc533428a9f4672e76901ada0abdabff8fcfda4c79472ae` |
+| en | v8 | `893FE65B` | `D9501003` | `727eb015f7d988a8dec347a693f8ab271404938777d4519b3bbfb90dc8efa3ec` |
 
 | 補丁 · Patch | BPS SHA-256 |
 | --- | --- |
-| `GvZ-zh-HK.bps` | `00667b30a8024b6806ac8f189867abb04c87afb0ed4d0f362831e1676ba4a487` |
-| `GvZ-zh-TW.bps` | `464f44c357e09f3b42c27812a07bdcad43e2ec2a847b437298ee74ed40f64cb9` |
-| `GvZ-en.bps` | `28537ffa0f3d6d4290aacb675e718983b1dbd0860f61a1b65767917820b721d5` |
+| `GvZ-zh-HK-v11.bps` | `0d88cf25fb4ff609b14124dc55e0e70b96ab58b964a47e81119cce3211f7794d` |
+| `GvZ-zh-TW-v8.bps` | `9b637894dfb5fd2f7dceec79889e6994b146d056b4348172544b3e0e3a3f4e50` |
+| `GvZ-en-v8.bps` | `4344269ce12f0ec13f97d0da17e260f6513f8dc3fdb8059c160fc6da9dac8134` |
 
 ## 測試範圍 · What was tested
 
-四人投票測試涵蓋 40 個戰場的 2,308 種可用組合。
+三種語言均以 PCSX2 2.8.2 測試至第二場戰鬥，核對過場字幕、作戰說明、MS 強化及秘技。連線模式會自動關閉秘技。今次未重跑四人對戰，亦未用 Android 掌機實測。
 
-Automated four-peer voting covered 2,308 eligible stage, unit and weapon combinations across 40 stages. The previous Mesh 0.5.0 test used four Linux ARM64 virtual machines with mixed HK, TW and English copies on **Jaburo only**. During combat the host disconnected, Mesh took over and all three remaining players finished with matching results.
-
-今版已用四部 Linux ARM64 虛擬機，以香港繁中、台灣繁中同英文混合連線，完成一場 PCSX2 對戰同一次留房再戰，並逐幀核對秘技鎖定狀態。  
-Four Linux ARM64 virtual machines completed a mixed-language PCSX2 match and a same-room rematch. Each player’s built-in cheat lock was checked every frame. This test covered one setup. Physical handhelds, cross-platform matches, voice and disconnect recovery were outside this run.
+PCSX2 2.8.2 checks covered the opening AEUG route through the second battle in all three languages. Network entry cleared the seven cheats. Automated tests checked the match and rematch locks. This update did not include a fresh four-player session, a full campaign or a physical Android device test.
 
 ## 翻譯與授權 · Translations and licensing
 
