@@ -1,4 +1,14 @@
-# GVSG Mesh 0.5.6 · Android ARM64
+# GVSG Mesh · Android ARM64
+
+## GVSG Mesh 對戰預覽版 · Battle preview
+
+**[下載 · Download Mac 0.7.2 + Android 0.6.2](https://github.com/ccdevprj/PS2GVSG-HKRevival/releases/tag/v0.7.2-preview)**　·　HK v11 · TW v8 · EN v8
+
+- **香港繁中**　電腦同 Android 可以一齊對戰。兩邊都要更新 Mesh，已經匯入上面版本嘅譯本可以照用。唔同網絡揀「網上對戰」，房主開朋友房，私下傳邀請畀朋友。
+- **台灣繁中**　Mac 與 Android 可以一起對戰。請雙方更新 Mesh，已匯入的相同版本譯本可繼續使用。使用不同網路時，請選網際網路對戰，建立好友房間後私下傳送邀請。
+- **English**　Update Mesh on both devices. Use PCSX2 2.8.2 on Apple silicon and ARMSX2 3.1 on Android ARM64. On different networks, select **Internet Battle** and share the invitation privately. For the same Wi-Fi, select **LAN**. See the download page for setup and rematches.
+
+## 穩定版 · Stable Mesh 0.5.6
 
 **Android 9+**　·　`org.ccdev.gvsgmesh`　·　[下載 · Download](https://github.com/ccdevprj/PS2GVSG-HKRevival/releases/tag/v0.5.6)  
 **HK v11 · TW v8 · EN v8**
