@@ -111,26 +111,25 @@ The most votes win. For a tie, read the votes in seat order and use the first vo
 **語音及再戰**　在瀏覽器加入語音，可靜音或按住 V 發言，對戰時亦可按住 R3。四人完成一局後，核對結果碼，兩分鐘內全數同意便可留房再戰。  
 **Voice and rematch**　Join voice in the browser. You can listen, mute or hold **V** to talk. During battle you can also hold **R3**. If all four finish, compare result codes and vote within two minutes to play again in the same room.
 
-> **下次更新 · Team-only voice chat**  
-> 目前電腦版使用全房語音。下次更新計劃加入隊內語音，讓你只跟隊友通話。  
-> Desktop voice chat currently includes the whole room. The next Mesh update is planned to add team-only voice chat so you can talk privately with your teammate.
+> **電腦版全房語音 · Desktop room chat**  
+> 房內所有人都聽到你講嘢。Everyone in the room can hear you when you speak.
 
 ### 一人斷線，電腦接手 · Mesh CPU takeover
 
-只限電腦版對戰進行中。一人斷線（包括房主），餘下三人必須對斷線座位及操作紀錄達成一致，Mesh 才會接手。再有一人斷線、紀錄不符或逾時，對戰即告結束。電腦接手打完一局後，請重新開四人房。
+只限電腦版對戰進行中。一人斷線（包括房主），餘下三人仍然同步，電腦就可以接手。再有一人斷線、紀錄不符或逾時，對戰即告結束。電腦接手打完一局後，請重新開四人房。
 
-During active desktop combat, if one player drops out, even the host, the three survivors must agree on the lost seat and input history. Mesh can then generate controls for that unit and finish the round as **2v1 + CPU**. A second loss, mismatch or timeout ends the battle. Stay connected during setup and results. **Create a new four-player room after a CPU finish.** The translation patch alone cannot take over a seat.
+During active desktop combat, if one player drops out, even the host, a CPU can take over if the other three players stay in sync. Finish the round as **2v1 + CPU**. A second loss, mismatch or timeout ends the battle. Stay connected during setup and results. **Create a new four-player room after a CPU finish.** The translation patch alone cannot take over a seat.
 
 ### 連線貼士 · Connection tips
 
 - 找不到房間時，核對版本、網絡、模式及邀請。避免使用會隔離裝置的訪客 Wi-Fi。  
-  Check the version, LAN, mode and invitation. Avoid guest Wi-Fi that isolates devices. A green probe requires five replies with a median below 50 ms and a spread of at most 20 ms.
+  Check the version, LAN, mode and invitation. Avoid guest Wi-Fi that isolates devices. If the check fails, pause other downloads and try again.
 - 快速配對只搜尋區域網絡內的公開房，優先選人數多、延遲低的房間。沒有合適房間時會建立公開房。  
   **Quick match** prefers compatible public LAN rooms with more players, then lower latency. If none pass, it creates a public LAN room. There is no internet matchmaking.
 - 玩家編號及封鎖名單儲存在本機，請勿分享個人設定。  
   Your random player ID and block list are local. Keep your profile private. You can block recent players after leaving.
 - 只測試連線時，所有電腦都要選取相同模式。Android 只可匯入、套用補丁及測試房間。  
-  Select **Room check** on every desktop for a 600-step test without PCSX2. [Android](Android.md) supports patching and room checks only. iOS and iPadOS are unsupported.
+  Select **Room check** on every desktop to check your connection without starting PCSX2. [Android](Android.md) supports patching and room checks only. iOS and iPadOS are unsupported.
 
 <details>
 <summary>機體及戰場 · 66 selectable units and variants · 40 stages</summary>
@@ -182,12 +181,6 @@ CRC-32 `20DBFDC4`
 | `GvZ-zh-HK-v11.bps` | `0d88cf25fb4ff609b14124dc55e0e70b96ab58b964a47e81119cce3211f7794d` |
 | `GvZ-zh-TW-v8.bps` | `9b637894dfb5fd2f7dceec79889e6994b146d056b4348172544b3e0e3a3f4e50` |
 | `GvZ-en-v8.bps` | `4344269ce12f0ec13f97d0da17e260f6513f8dc3fdb8059c160fc6da9dac8134` |
-
-## 測試範圍 · What was tested
-
-三種語言均以 PCSX2 2.8.2 測試至第二場戰鬥，核對過場字幕、作戰說明、MS 強化及秘技。連線模式會自動關閉秘技。今次未重跑四人對戰，亦未用 Android 掌機實測。
-
-PCSX2 2.8.2 checks covered the opening AEUG route through the second battle in all three languages. Network entry cleared the seven cheats. Automated tests checked the match and rematch locks. This update did not include a fresh four-player session, a full campaign or a physical Android device test.
 
 ## 翻譯與授權 · Translations and licensing
 
